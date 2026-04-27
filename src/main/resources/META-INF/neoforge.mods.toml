@@ -1,0 +1,35 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+issueTrackerURL = "https://github.com/davidjjung/leafittome/issues"
+license = "MIT License"
+
+[[mixins]]
+config = "leafittome.mixins.json"
+
+[[mods]]
+modId = "leafittome"
+version = "${mod_version}"
+logoFile = "logo.png"
+itemIcon = "minecraft:dirt"
+configBackground = "minecraft:textures/block/dirt.png"
+authors = "DavigJ"
+credits = "DavigJ"
+displayURL = "https://github.com/davidjjung/leafittome"
+displayName = "Leaf It To Me"
+description = '''
+    Tweaks block face support rules, allowing instances of LeavesBlock to support blocks like torches and bells like any other full block.
+    '''
+
+[[dependencies.leafittome]]
+modId = "minecraft"
+type = "required"
+versionRange = "[${mc_version}]"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.leafittome]]
+modId = "neoforge"
+type = "required"
+versionRange = "[${neoforge},)"
+ordering = "AFTER"
+side = "BOTH"

@@ -1,0 +1,38 @@
+{
+  "replace": false,
+  "values": {
+    "minecraft:azalea_leaves": {
+      "blocks": [
+        {
+          "block": "minecraft:azalea_leaves"
+        },
+        {
+          "block": "minecraft:flowering_azalea_leaves"
+        },
+        {
+          "block": "minecraft:oak_log"
+        }
+      ]
+    },
+    "minecraft:oak_leaves": {
+      "blocks": [
+        {
+          "block": "minecraft:oak_leaves"
+        },
+        {
+          "block": "minecraft:oak_log"
+        }
+      ]
+    },
+    "minecraft:birch_leaves": {
+      "blocks": [
+        {
+          "block": "minecraft:birch_leaves"
+        },
+        {
+          "block": "minecraft:birch_log"
+        }
+      ]
+    }
+  }
+}
