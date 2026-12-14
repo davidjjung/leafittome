@@ -8,6 +8,7 @@
     "LeavesBlockMixin"
   ],
   "client": [
+    "FallingMapleLeafParticleMixin"
   ],
   "injectors": {
     "defaultRequire": 1

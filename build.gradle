@@ -53,6 +53,20 @@ configurations {
 
 dependencies {
     implementation "net.neoforged:neoforge:${neoforge}"
+
+    implementation("maven.modrinth:blueprint:8.2.0")
+    implementation("maven.modrinth:autumnity:6.0.1")
+
+    runtimeOnly("maven.modrinth:environmental:5.0.1")
+    runtimeOnly("maven.modrinth:no-mans-land:rMdXmqSX")
+    runtimeOnly("maven.modrinth:biolith:byVGeYWw")
+    runtimeOnly("maven.modrinth:atmospheric:7.0.1")
+    runtimeOnly("maven.modrinth:windswept:4.0.4")
+    runtimeOnly("maven.modrinth:spawn-mod:OgmUYgeL")
+    runtimeOnly("maven.modrinth:teallib:lZTBRemW")
+    runtimeOnly("maven.modrinth:alexscavesneo:CmTmcM4O")
+    runtimeOnly("maven.modrinth:citadel:ZkgKf4xj")
+
     runtimeOnly "maven.modrinth:rapid-leaf-decay:MtvdettX"
 
     compileOnly("mezz.jei:jei-${mc_version}-neoforge-api:${jei}")
