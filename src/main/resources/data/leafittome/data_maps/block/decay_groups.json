@@ -1,38 +1,276 @@
+
 {
-  "replace": false,
   "values": {
-    "minecraft:azalea_leaves": {
-      "blocks": [
-        {
-          "block": "minecraft:azalea_leaves"
-        },
-        {
-          "block": "minecraft:flowering_azalea_leaves"
-        },
-        {
-          "block": "minecraft:oak_log"
-        }
-      ]
-    },
     "minecraft:oak_leaves": {
-      "blocks": [
-        {
-          "block": "minecraft:oak_leaves"
-        },
-        {
-          "block": "minecraft:oak_log"
-        }
-      ]
+      "trees": [
+        "minecraft:oak",
+        "nomansland:apple"
+      ],
+      "logs": ["minecraft:oak_log"]
+    },
+    "minecraft:spruce_leaves": {
+      "trees": ["minecraft:spruce"],
+      "logs": ["minecraft:spruce_log"]
     },
     "minecraft:birch_leaves": {
-      "blocks": [
-        {
-          "block": "minecraft:birch_leaves"
-        },
-        {
-          "block": "minecraft:birch_log"
-        }
+      "trees": ["minecraft:birch"],
+      "logs": ["minecraft:birch_log"]
+    },
+    "minecraft:jungle_leaves": {
+      "trees": ["minecraft:jungle"],
+      "logs": ["minecraft:jungle_log"]
+    },
+    "minecraft:acacia_leaves": {
+      "trees": [
+        "minecraft:acacia",
+        "windswept:flowering_acacia"
+      ],
+      "logs": ["minecraft:acacia_log"]
+    },
+    "minecraft:dark_oak_leaves": {
+      "trees": ["minecraft:dark_oak"],
+      "logs": ["minecraft:dark_oak_log"]
+    },
+    "minecraft:mangrove_leaves": {
+      "trees": ["minecraft:mangrove"],
+      "logs": ["minecraft:mangrove_log"]
+    },
+    "minecraft:cherry_leaves": {
+      "trees": ["minecraft:cherry"],
+      "logs": ["minecraft:cherry_log"]
+    },
+    "minecraft:pale_oak_leaves": {
+      "trees": ["minecraft:pale_oak"],
+      "logs": ["minecraft:pale_oak_log"]
+    },
+    "minecraft:azalea_leaves": {
+      "trees": ["minecraft:azalea"],
+      "logs": [
+        "minecraft:oak_log",
+        "caverns_and_chasms:azalea_log"
       ]
+    },
+    "minecraft:flowering_azalea_leaves": {
+      "trees": ["minecraft:azalea"],
+      "logs": [
+        "minecraft:oak_log",
+        "caverns_and_chasms:azalea_log"
+      ]
+    },
+
+    "environmental:pine_leaves": {
+      "trees": ["environmental:pine"],
+      "logs": ["environmental:pine_log"]
+    },
+    "environmental:willow_leaves": {
+      "trees": ["environmental:willow"],
+      "logs": ["environmental:willow_log"]
+    },
+    "environmental:plum_leaves": {
+      "trees": ["environmental:plum"],
+      "logs": ["environmental:plum_log"]
+    },
+    "environmental:cheerful_plum_leaves": {
+      "trees": ["environmental:cheerful_plum"],
+      "logs": ["environmental:plum_log"]
+    },
+    "environmental:moody_plum_leaves": {
+      "trees": ["environmental:moody_plum"],
+      "logs": ["environmental:plum_log"]
+    },
+    "environmental:wisteria_leaves": {
+      "trees": [
+        "environmental:pink_wisteria",
+        "environmental:blue_wisteria",
+        "environmental:purple_wisteria",
+        "environmental:white_wisteria"
+      ],
+      "logs": [
+        "environmental:wisteria_log"
+      ]
+    },
+    "environmental:pink_wisteria_leaves": {
+      "trees": ["environmental:pink_wisteria"],
+      "logs": ["environmental:wisteria_log"]
+    },
+    "environmental:blue_wisteria_leaves": {
+      "trees": ["environmental:blue_wisteria"],
+      "logs": ["environmental:wisteria_log"]
+    },
+    "environmental:purple_wisteria_leaves": {
+      "trees": ["environmental:purple_wisteria"],
+      "logs": ["environmental:wisteria_log"]
+    },
+    "environmental:white_wisteria_leaves": {
+      "trees": ["environmental:white_wisteria"],
+      "logs": ["environmental:wisteria_log"]
+    },
+
+    "atmospheric:rosewood_leaves": {
+      "trees": ["atmospheric:rosewood"],
+      "logs": ["atmospheric:rosewood_log"]
+    },
+    "atmospheric:yucca_leaves": {
+      "trees": ["atmospheric:yucca"],
+      "logs": ["atmospheric:yucca_log"]
+    },
+    "atmospheric:aspen_leaves": {
+      "trees": ["atmospheric:aspen"],
+      "logs": [
+        "atmospheric:aspen_log",
+        "atmospheric:watchful_aspen_log"
+      ]
+    },
+    "atmospheric:green_aspen_leaves": {
+      "trees": ["atmospheric:green_aspen"],
+      "logs": [
+        "atmospheric:aspen_log",
+        "atmospheric:watchful_aspen_log"
+      ]
+    },
+    "atmospheric:morado_leaves": {
+      "trees": ["atmospheric:morado"],
+      "logs": ["atmospheric:morado_log"]
+    },
+    "atmospheric:flowering_morado_leaves": {
+      "trees": ["atmospheric:morado"],
+      "logs": ["atmospheric:morado_log"]
+    },
+    "atmospheric:laurel_leaves": {
+      "trees": ["atmospheric:laurel"],
+      "logs": ["atmospheric:laurel_log"]
+    },
+    "atmospheric:dry_laurel_leaves": {
+      "trees": ["atmospheric:dry_laurel"],
+      "logs": ["atmospheric:laurel_log"]
+    },
+    "atmospheric:kousa_leaves": {
+      "trees": ["atmospheric:kousa"],
+      "logs": ["atmospheric:kousa_log"]
+    },
+    "atmospheric:grimwood_leaves": {
+      "trees": ["atmospheric:grimwood"],
+      "logs": ["atmospheric:grimwood_log"]
+    },
+
+    "autumnity:maple_leaves": {
+      "trees": ["autumnity:maple"],
+      "logs": ["autumnity:maple_log"]
+    },
+    "autumnity:yellow_maple_leaves": {
+      "trees": ["autumnity:yellow_maple"],
+      "logs": ["autumnity:maple_log"]
+    },
+    "autumnity:orange_maple_leaves": {
+      "trees": ["autumnity:orange_maple"],
+      "logs": ["autumnity:maple_log"]
+    },
+    "autumnity:red_maple_leaves": {
+      "trees": ["autumnity:red_maple"],
+      "logs": ["autumnity:maple_log"]
+    },
+
+    "upgrade_aquatic:river_leaves": {
+      "trees": ["upgrade_aquatic:river"],
+      "logs": ["upgrade_aquatic:river_log"]
+    },
+
+    "nomansland:maple_leaves": {
+      "trees": ["nomansland:maple"],
+      "logs": ["nomansland:maple_log"]
+    },
+    "nomansland:red_maple_leaves": {
+      "trees": ["nomansland:red_maple"],
+      "logs": ["nomansland:maple_log"]
+    },
+    "nomansland:pine_leaves": {
+      "trees": ["nomansland:pine"],
+      "logs": ["nomansland:pine_log"]
+    },
+    "nomansland:walnut_leaves": {
+      "trees": ["nomansland:walnut"],
+      "logs": ["nomansland:walnut_log"]
+    },
+    "nomansland:willow_leaves": {
+      "trees": ["nomansland:willow"],
+      "logs": ["nomansland:willow_log"]
+    },
+    "nomansland:autumnal_oak_leaves": {
+      "trees": [
+        "nomansland:autumnal_oak",
+        "nomansland:pear"
+      ],
+      "logs": ["minecraft:oak_log"]
+    },
+    "nomansland:yellow_birch_leaves": {
+      "trees": ["nomansland:yellow_birch"],
+      "logs": ["minecraft:birch_log"]
+    },
+    "nomansland:apple_fruit_leaves": {
+      "trees": ["nomansland:apple"],
+      "logs": ["minecraft:oak_log"]
+    },
+    "nomansland:pear_fruit_leaves": {
+      "trees": ["nomansland:pear"],
+      "logs": ["minecraft:oak_log"]
+    },
+    "nomansland:frosted_leaves": {
+      "trees": [
+        "nomansland:frosted_spruce",
+        "nomansland:frosted_pine"
+      ],
+      "logs": [
+        "minecraft:spruce_log",
+        "nomansland:pine_log"
+      ]
+    },
+
+    "windswept:chestnut_leaves": {
+      "trees": ["windswept:chestnut"],
+      "logs": ["windswept:chestnut_log"]
+    },
+    "windswept:holly_leaves": {
+      "trees": ["windswept:holly"],
+      "logs": ["windswept:holly_log"]
+    },
+    "windswept:flowering_acacia_leaves": {
+      "trees": ["windswept:flowering_acacia"],
+      "logs": ["minecraft:acacia_log"]
+    },
+    "windswept:pine_leaves": {
+      "trees": ["windswept:pine"],
+      "logs": [
+        "windswept:pine_log",
+        "windswept:weathered_pine_log"
+      ]
+    },
+
+    "architects_palette:twisted_leaves": {
+      "trees": ["architects_palette:twisted"],
+      "logs": ["architects_palette:twisted_log"]
+    },
+
+    "spawn:date_leaves": {
+      "trees": ["spawn:date"],
+      "logs": ["spawn:date_log"]
+    },
+
+    "alexscaves:ancient_leaves": {
+      "trees": ["alexscaves:ancient"],
+      "logs": ["minecraft:jungle_log"]
+    },
+
+    "going_coastal:crabapple_leaves": {
+      "trees": ["going_coastal:crabapple"],
+      "logs": ["minecraft:dark_oak_log"]
+    },
+    "going_coastal:flowering_crabapple_leaves": {
+      "trees": ["going_coastal:crabapple"],
+      "logs": ["minecraft:dark_oak_log"]
+    },
+    "going_coastal:crabapple_fruit_leaves": {
+      "trees": ["going_coastal:crabapple"],
+      "logs": ["minecraft:dark_oak_log"]
     }
   }
 }
