@@ -66,6 +66,8 @@ dependencies {
     runtimeOnly("maven.modrinth:teallib:lZTBRemW")
     runtimeOnly("maven.modrinth:alexscavesneo:CmTmcM4O")
     runtimeOnly("maven.modrinth:citadel:ZkgKf4xj")
+    runtimeOnly "maven.modrinth:vanillabackport:mGS7BxD4"
+    runtimeOnly "maven.modrinth:platform:rh4p4ixM"
 
     runtimeOnly "maven.modrinth:rapid-leaf-decay:MtvdettX"
 
